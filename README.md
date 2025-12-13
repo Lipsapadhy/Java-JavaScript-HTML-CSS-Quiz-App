@@ -12,7 +12,7 @@ This interactive quiz is a fun way to test your knowledge and see how well you k
 
 I’d love for you to try it out and share your scores with me! Your feedback is invaluable as I continue to improve the app. 😊
 
-🔗 https://lnkd.in/g2fitfhH
+🔗 https://java-java-script-html-css-quiz-app-mu.vercel.app/
 
 
 Feel free to ping me with your scores and let me know how you did!
